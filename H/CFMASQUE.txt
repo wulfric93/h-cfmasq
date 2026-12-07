@@ -1,0 +1,36 @@
+
+#profile-title: WARP-MASQUE-CF
+#profile-update-interval: 12
+
+{
+  "outbounds": [
+    {
+      "type": "masque",
+      "tag": "warp-masque",
+      "vhttp": "auto",
+      "server_name": "speed.cloudflare.com",
+      "device": {
+        "private_key": "MHcCAQEEIPwTJblDBokwqOo1Jc6h6fm+hjmY71hSuUNe5R2cp83boAoGCCqGSM49AwEHoUQDQgAEc3h/9U2OGXWZ6lvrKNjaRj8igiZBlbvMNq2Tmbx4cVdnd5pvgNOH4RYo4DqkqEqI5RaLudLUDHybfp/zy3WQ+w==",
+        "ipv4": "172.16.0.2/32",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a/128",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    }
+  ],
+  "route": {
+    "final": "warp-masque"
+  }
+}

@@ -1,5 +1,5 @@
 //profile-title: base64:Q3liZXJIdW50ZXJzIFVubGltaXRlZA==
-//profile-update-interval: 24
+//profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=2147483648; expire=1796675400
 
 

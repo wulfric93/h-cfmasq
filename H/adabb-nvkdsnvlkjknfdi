@@ -1,0 +1,33 @@
+
+{
+  "outbounds": [
+    {
+      "type": "masque",
+      "tag": "Cloudflare MASQUE - Auto",
+      "vhttp": "auto",
+      "server_name": "chess.com",
+      "device": {
+        "private_key": "MHcCAQEEIFpaEq2O886bN5usMTMR6IRoMmBbXK9oud+SFYMFjCPBoAoGCCqGSM49AwEHoUQDQgAE3Xn0UecveML0SVFASD8Oy3N/tazQHfjt8s+UrayEe+6Vc2xFs64bwnkrUxJO3votVth4h4kBaT6WtgNucjea1w==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    }
+  ]
+}

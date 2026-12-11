@@ -1,11 +1,9 @@
 {
-  "outbounds": [
+  "outbounds":   [
     {
       "type": "masque",
       "tag": "Cloudflare MASQUE - Auto",
-      "vhttp": "auto",
-      "server_name": "chess.com",
-      "device": {
+      "device":       {
         "private_key": "MHcCAQEEIEkXy+XZtkeTpEI2lF7oNmVixTiWBbfctT9GFNJJT8BKoAoGCCqGSM49AwEHoUQDQgAEXTa5Qe2Y/a9JB/t9RgiBfKnmwN68PQS7GX2dY/HdnZd9Uk9VRb2BVMhbweTpvXQX0gqGhlLQCM1o2IWpG1lk9A==",
         "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
         "ipv4": "172.16.0.2",
@@ -15,9 +13,9 @@
         "endpoint_h2_v4": "162.159.198.2:443",
         "endpoint_h2_v6": "[2606:4700:103::2]:443"
       },
-      "scanner": {
+      "scanner":       {
         "enabled": true,
-        "ports": [
+        "ports":         [
           443,
           500,
           1701,
@@ -26,7 +24,9 @@
           8443,
           8095
         ]
-      }
+      },
+      "vhttp": "auto",
+      "server_name": "chess.com"
     },
     {
       "type": "shadowsocks",
@@ -38,32 +38,6 @@
       "network": "tcp"
     }
   ],
-"route": {
-  "rules": [
-    {
-      "action": "sniff"
-    },
-    {
-      "domain_suffix": [
-        "chatgpt.com",
-        "openai.com",
-        "oaistatic.com",
-        "oaiusercontent.com"
-      ],
-      "network": "udp",
-      "action": "reject"
-    },
-    {
-      "domain_suffix": [
-        "chatgpt.com",
-        "openai.com",
-        "oaistatic.com",
-        "oaiusercontent.com"
-      ],
-      "action": "route",
-      "outbound": "MD §hide§"
-    }
-  ],
-  "final": "Cloudflare MASQUE - Auto",
-  "auto_detect_interface": true
+  "endpoints":   [
+  ]
 }

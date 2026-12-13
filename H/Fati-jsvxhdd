@@ -1,11 +1,861 @@
-
 {
   "outbounds": [
     {
-      "type": "masque",
+      "type": "urltest",
       "tag": "Cloudflare MASQUE - Auto",
+      "outbounds": [
+        "MASQUE - chatgpt.com",
+        "MASQUE - www.chatgpt.com",
+        "MASQUE - chat.openai.com",
+        "MASQUE - ws.chatgpt.com",
+        "MASQUE - android.chat.openai.com",
+        "MASQUE - tcr9i.chat.openai.com",
+        "MASQUE - chess.com",
+        "MASQUE - cloudflareinsights.com",
+        "MASQUE - grok.com",
+        "MASQUE - elsevier.com",
+        "MASQUE - qaraati.ir",
+        "MASQUE - iranva.ir",
+        "MASQUE - app.hubspot.com",
+        "MASQUE - masterwow.ir",
+        "MASQUE - ilovepdf.com",
+        "MASQUE - tgju.org",
+        "MASQUE - hcaptcha.com",
+        "MASQUE - github.com",
+        "MASQUE - sciencedirect.com",
+        "MASQUE - researchgate.net",
+        "MASQUE - hyundai.com",
+        "MASQUE - verizon.com",
+        "MASQUE - scopus.com",
+        "MASQUE - sourceforge.net",
+        "MASQUE - speedtest.net",
+        "MASQUE - npmjs.com",
+        "MASQUE - tandfonline.com",
+        "MASQUE - speedtest.org",
+        "MASQUE - yahoo.com",
+        "MASQUE - openai.com"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "3m",
+      "tolerance": 50
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - chatgpt.com",
+      "vhttp": "auto",
+      "server_name": "chatgpt.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - www.chatgpt.com",
+      "vhttp": "auto",
+      "server_name": "www.chatgpt.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - chat.openai.com",
+      "vhttp": "auto",
+      "server_name": "chat.openai.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - ws.chatgpt.com",
+      "vhttp": "auto",
+      "server_name": "ws.chatgpt.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - android.chat.openai.com",
+      "vhttp": "auto",
+      "server_name": "android.chat.openai.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - tcr9i.chat.openai.com",
+      "vhttp": "auto",
+      "server_name": "tcr9i.chat.openai.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - chess.com",
       "vhttp": "auto",
       "server_name": "chess.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - cloudflareinsights.com",
+      "vhttp": "auto",
+      "server_name": "cloudflareinsights.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - grok.com",
+      "vhttp": "auto",
+      "server_name": "grok.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - elsevier.com",
+      "vhttp": "auto",
+      "server_name": "elsevier.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - qaraati.ir",
+      "vhttp": "auto",
+      "server_name": "qaraati.ir",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - iranva.ir",
+      "vhttp": "auto",
+      "server_name": "iranva.ir",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - app.hubspot.com",
+      "vhttp": "auto",
+      "server_name": "app.hubspot.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - masterwow.ir",
+      "vhttp": "auto",
+      "server_name": "masterwow.ir",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - ilovepdf.com",
+      "vhttp": "auto",
+      "server_name": "ilovepdf.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - tgju.org",
+      "vhttp": "auto",
+      "server_name": "tgju.org",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - hcaptcha.com",
+      "vhttp": "auto",
+      "server_name": "hcaptcha.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - github.com",
+      "vhttp": "auto",
+      "server_name": "github.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - sciencedirect.com",
+      "vhttp": "auto",
+      "server_name": "sciencedirect.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - researchgate.net",
+      "vhttp": "auto",
+      "server_name": "researchgate.net",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - hyundai.com",
+      "vhttp": "auto",
+      "server_name": "hyundai.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - verizon.com",
+      "vhttp": "auto",
+      "server_name": "verizon.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - scopus.com",
+      "vhttp": "auto",
+      "server_name": "scopus.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - sourceforge.net",
+      "vhttp": "auto",
+      "server_name": "sourceforge.net",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - speedtest.net",
+      "vhttp": "auto",
+      "server_name": "speedtest.net",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - npmjs.com",
+      "vhttp": "auto",
+      "server_name": "npmjs.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - tandfonline.com",
+      "vhttp": "auto",
+      "server_name": "tandfonline.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - speedtest.org",
+      "vhttp": "auto",
+      "server_name": "speedtest.org",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - yahoo.com",
+      "vhttp": "auto",
+      "server_name": "yahoo.com",
+      "device": {
+        "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
+        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
+        "ipv4": "172.16.0.2",
+        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
+        "endpoint_v4": "162.159.198.2:443",
+        "endpoint_v6": "[2606:4700:103::2]:443",
+        "endpoint_h2_v4": "162.159.198.2:443",
+        "endpoint_h2_v6": "[2606:4700:103::2]:443"
+      },
+      "scanner": {
+        "enabled": true,
+        "ports": [
+          443,
+          500,
+          1701,
+          4500,
+          4443,
+          8443,
+          8095
+        ]
+      }
+    },
+    {
+      "type": "masque",
+      "tag": "MASQUE - openai.com",
+      "vhttp": "auto",
+      "server_name": "openai.com",
       "device": {
         "private_key": "MHcCAQEEIEp6Q0UJ5JTAw6s6nO43ggUSQqid8Oc/bC7ixlQnioYdoAoGCCqGSM49AwEHoUQDQgAEWLnQFrEVUMc8nEHyMlQ/VR9R87FM+HRXlTfXeyL5Rp1yUzFWz+d8gTaH5qrJs58P5DO4vje2d/8OWZy8VY4fpA==",
         "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",

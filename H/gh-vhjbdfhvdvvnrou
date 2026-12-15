@@ -1,71 +1,9 @@
-{
-  "outbounds": [
-    {
-      "type": "urltest",
-      "tag": "Cloudflare MASQUE - Auto",
-      "outbounds": [
-        "MASQUE - grok.com",
-        "MASQUE - chatgpt.com"
-      ],
-      "url": "https://www.gstatic.com/generate_204",
-      "interval": "3m",
-      "tolerance": 50
-    },
-    {
-      "type": "masque",
-      "tag": "MASQUE - grok.com",
-      "vhttp": "auto",
-      "server_name": "grok.com",
-      "device": {
-        "private_key": "MHcCAQEEIJ65/oJKXqZtXOGUcn5RWsqEHcj/nt0fCU/NbcpDpv/BoAoGCCqGSM49AwEHoUQDQgAEPzb1Yqacu6iSWzK4pHMCOOmNTKIZLphLDr/HTgIykD0AOx/aj0rap4PpSoq6zmMEVfJ301f6nbjis6nOkfE8WQ==",
-        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-        "ipv4": "172.16.0.2",
-        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
-        "endpoint_v4": "162.159.198.2:443",
-        "endpoint_v6": "[2606:4700:103::2]:443",
-        "endpoint_h2_v4": "162.159.198.2:443",
-        "endpoint_h2_v6": "[2606:4700:103::2]:443"
-      },
-      "scanner": {
-        "enabled": true,
-        "ports": [
-          443,
-          500,
-          1701,
-          4500,
-          4443,
-          8443,
-          8095
-        ]
-      }
-    },
-    {
-      "type": "masque",
-      "tag": "MASQUE - chatgpt.com",
-      "vhttp": "auto",
-      "server_name": "chatgpt.com",
-      "device": {
-        "private_key": "MHcCAQEEIJ65/oJKXqZtXOGUcn5RWsqEHcj/nt0fCU/NbcpDpv/BoAoGCCqGSM49AwEHoUQDQgAEPzb1Yqacu6iSWzK4pHMCOOmNTKIZLphLDr/HTgIykD0AOx/aj0rap4PpSoq6zmMEVfJ301f6nbjis6nOkfE8WQ==",
-        "endpoint_public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
-        "ipv4": "172.16.0.2",
-        "ipv6": "2606:4700:110:8451:5d78:abef:6fc1:370a",
-        "endpoint_v4": "162.159.198.2:443",
-        "endpoint_v6": "[2606:4700:103::2]:443",
-        "endpoint_h2_v4": "162.159.198.2:443",
-        "endpoint_h2_v6": "[2606:4700:103::2]:443"
-      },
-      "scanner": {
-        "enabled": true,
-        "ports": [
-          443,
-          500,
-          1701,
-          4500,
-          4443,
-          8443,
-          8095
-        ]
-      }
-    }
-  ]
-}
+https://sub.vlessfo.ru/vlessforu/working_configs.txt
+https://shadowmere.xyz/api/b64sub/#Shadowmere
+https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_universal.txt
+https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt
+https://openproxylist.com/v2ray/rawlist/subscribe#OPL
+https://www.ermao.net/sub/v2ray/ermao.net
+https://raw.githubusercontent.com/EEvanescence/4Diana/main/By-protocol/ss.txt
+https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/main/kizyakbeta7.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt

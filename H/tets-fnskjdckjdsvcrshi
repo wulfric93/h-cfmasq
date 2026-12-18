@@ -1,879 +1,126 @@
-//profile-title: base64:VEVTVA==
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-
-{
- "outbounds": [],
- "endpoints": [
-  {
-   "type": "wireguard",
-   "tag": "🇩🇪 Frankfurt - Expires 23 Dec 2026 2.41 AM GMT+3.30 § 0",
-   "mtu": 1280,
-   "address": "10.66.77.57/32",
-   "private_key": "By+navzyMT0JA4mZWgkglcsMC20m1swwsqeXGde3K6M=",
-   "peers": [
-    {
-     "address": "fra.voidly.ai",
-     "port": 443,
-     "public_key": "AmZESzbcDz3sgnCFhISaLCP9KgbwfEOGDDLM6geFMVs=",
-     "pre_shared_key": "IVGahpOFZ7fic+48FZ3DFiy8rrfyLw/UaC9Ym6mrpKU=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇩🇪 Frankfurt - Expires 23 Dec 2026 2.41 AM GMT+3.30 - AWG § 1",
-   "useIntegratedTun": false,
-   "private_key": "By+navzyMT0JA4mZWgkglcsMC20m1swwsqeXGde3K6M=",
-   "address": "10.66.77.57/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "fra.voidly.ai",
-     "port": 443,
-     "public_key": "AmZESzbcDz3sgnCFhISaLCP9KgbwfEOGDDLM6geFMVs=",
-     "preshared_key": "IVGahpOFZ7fic+48FZ3DFiy8rrfyLw/UaC9Ym6mrpKU=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇺🇸 New York - Expires 23 Dec 2026 2.41 AM GMT+3.30 § 2",
-   "mtu": 1280,
-   "address": "10.66.74.130/32",
-   "private_key": "V0CP9KxBRMEEUJ6zpnLqdTqkc0LicjMVCSnxp6llUKw=",
-   "peers": [
-    {
-     "address": "nyc.voidly.ai",
-     "port": 443,
-     "public_key": "N9pmHO0hRv7hRuRmlXkWAoBKUvwK6fsNJGRyWTHAIzs=",
-     "pre_shared_key": "CxcvfhXzmly5bJyWm46FqyvR7e0RLKr3TyojlWYTqRQ=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇺🇸 New York - Expires 23 Dec 2026 2.41 AM GMT+3.30 - AWG § 3",
-   "useIntegratedTun": false,
-   "private_key": "V0CP9KxBRMEEUJ6zpnLqdTqkc0LicjMVCSnxp6llUKw=",
-   "address": "10.66.74.130/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "nyc.voidly.ai",
-     "port": 443,
-     "public_key": "N9pmHO0hRv7hRuRmlXkWAoBKUvwK6fsNJGRyWTHAIzs=",
-     "preshared_key": "CxcvfhXzmly5bJyWm46FqyvR7e0RLKr3TyojlWYTqRQ=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇮🇳 Bangalore - Expires 23 Dec 2026 2.41 AM GMT+3.30 § 4",
-   "mtu": 1280,
-   "address": "10.66.69.22/32",
-   "private_key": "JzFcM2YsmbHqMkebVpb1kfDG0wycvcErQxwDmDvkTpY=",
-   "peers": [
-    {
-     "address": "blr.voidly.ai",
-     "port": 443,
-     "public_key": "GjGu2255ew8rgZEkCvdmDUXjVHYwvm4tjzBxHGYChwg=",
-     "pre_shared_key": "YlbFlnShl0MidGQO4smg6qVrKNwy8bGqCgh4NoLWrH0=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇮🇳 Bangalore - Expires 23 Dec 2026 2.41 AM GMT+3.30 - AWG § 5",
-   "useIntegratedTun": false,
-   "private_key": "JzFcM2YsmbHqMkebVpb1kfDG0wycvcErQxwDmDvkTpY=",
-   "address": "10.66.69.22/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "blr.voidly.ai",
-     "port": 443,
-     "public_key": "GjGu2255ew8rgZEkCvdmDUXjVHYwvm4tjzBxHGYChwg=",
-     "preshared_key": "YlbFlnShl0MidGQO4smg6qVrKNwy8bGqCgh4NoLWrH0=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇯🇵 Tokyo - Expires 23 Dec 2026 2.41 AM GMT+3.30 § 6",
-   "mtu": 1280,
-   "address": "10.66.65.86/32",
-   "private_key": "v31DW0mNQyYwZggO/Lkt6u3OU4eMerzxHBlrC+TWPb4=",
-   "peers": [
-    {
-     "address": "nrt.voidly.ai",
-     "port": 443,
-     "public_key": "78A0ZEDvaz0ZtTeU5sgppqNmU1/pNXVoAqoiZben8l0=",
-     "pre_shared_key": "a5Q51IpAUoB/Pq1SwInpVPUJhNX1HxCRpVqQoOvHxjg=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇯🇵 Tokyo - Expires 23 Dec 2026 2.41 AM GMT+3.30 - AWG § 7",
-   "useIntegratedTun": false,
-   "private_key": "v31DW0mNQyYwZggO/Lkt6u3OU4eMerzxHBlrC+TWPb4=",
-   "address": "10.66.65.86/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "nrt.voidly.ai",
-     "port": 443,
-     "public_key": "78A0ZEDvaz0ZtTeU5sgppqNmU1/pNXVoAqoiZben8l0=",
-     "preshared_key": "a5Q51IpAUoB/Pq1SwInpVPUJhNX1HxCRpVqQoOvHxjg=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇸🇬 Singapore - Expires 23 Dec 2026 2.41 AM GMT+3.30 § 8",
-   "mtu": 1280,
-   "address": "10.66.68.6/32",
-   "private_key": "b/rdCZyXZeT6TtNvE7lLMC0BAduJs92w0zX2S38peaM=",
-   "peers": [
-    {
-     "address": "sin.voidly.ai",
-     "port": 443,
-     "public_key": "zIiwbqJ09gazDAFVl/rG+ks2cCgmvUzcQkPi1lb25Qk=",
-     "pre_shared_key": "DPlefZb04jpM42bf1OgdOzWEf+0gQk+GqcfcKbGpL4M=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇸🇬 Singapore - Expires 23 Dec 2026 2.41 AM GMT+3.30 - AWG § 9",
-   "useIntegratedTun": false,
-   "private_key": "b/rdCZyXZeT6TtNvE7lLMC0BAduJs92w0zX2S38peaM=",
-   "address": "10.66.68.6/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "sin.voidly.ai",
-     "port": 443,
-     "public_key": "zIiwbqJ09gazDAFVl/rG+ks2cCgmvUzcQkPi1lb25Qk=",
-     "preshared_key": "DPlefZb04jpM42bf1OgdOzWEf+0gQk+GqcfcKbGpL4M=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇬🇧 London - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 10",
-   "mtu": 1280,
-   "address": "10.66.73.68/32",
-   "private_key": "py8YtAC/T+8ng3PyLYvT2AYZIgehwoz6smrI/REPJ5E=",
-   "peers": [
-    {
-     "address": "lhr.voidly.ai",
-     "port": 443,
-     "public_key": "OVT9Us+t93oQCW5197kSGkhS2b/aPzfrzOrBgBz/Ag4=",
-     "pre_shared_key": "EwEBmKSaehN0Zv8v1QTSx+3vuIOjsXtJAVHfD4qhuS0=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇬🇧 London - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 11",
-   "useIntegratedTun": false,
-   "private_key": "py8YtAC/T+8ng3PyLYvT2AYZIgehwoz6smrI/REPJ5E=",
-   "address": "10.66.73.68/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "lhr.voidly.ai",
-     "port": 443,
-     "public_key": "OVT9Us+t93oQCW5197kSGkhS2b/aPzfrzOrBgBz/Ag4=",
-     "preshared_key": "EwEBmKSaehN0Zv8v1QTSx+3vuIOjsXtJAVHfD4qhuS0=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇺🇸 Chicago - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 12",
-   "mtu": 1280,
-   "address": "10.66.75.171/32",
-   "private_key": "95/zfTWCqUaqsezUA4awWLYnbviKEgfwHEmJVBw7gqo=",
-   "peers": [
-    {
-     "address": "ord.voidly.ai",
-     "port": 443,
-     "public_key": "gNCgCIyrS9WbhO6Q2GZyWCUYfajdfuLvlH8vOd4xjQo=",
-     "pre_shared_key": "qFLXyLcrovu7aV3s2CaywtCTNBO1D1ZWi8iX90y5IWs=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇺🇸 Chicago - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 13",
-   "useIntegratedTun": false,
-   "private_key": "95/zfTWCqUaqsezUA4awWLYnbviKEgfwHEmJVBw7gqo=",
-   "address": "10.66.75.171/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "ord.voidly.ai",
-     "port": 443,
-     "public_key": "gNCgCIyrS9WbhO6Q2GZyWCUYfajdfuLvlH8vOd4xjQo=",
-     "preshared_key": "qFLXyLcrovu7aV3s2CaywtCTNBO1D1ZWi8iX90y5IWs=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇨🇦 Toronto - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 14",
-   "mtu": 1280,
-   "address": "10.66.74.136/32",
-   "private_key": "f67A3nihvRlFgRencJ8PV6kFpastY4LOBtO38YCva6g=",
-   "peers": [
-    {
-     "address": "yyz.voidly.ai",
-     "port": 443,
-     "public_key": "Sp8b667raMkPlEyjwh4b+fAp6GcLD6I6wW4u9CeIZ1s=",
-     "pre_shared_key": "kcENBPBuSpfzQxSyFtWoqQes68U2iGbpGiDHxBQWP2o=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇨🇦 Toronto - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 15",
-   "useIntegratedTun": false,
-   "private_key": "f67A3nihvRlFgRencJ8PV6kFpastY4LOBtO38YCva6g=",
-   "address": "10.66.74.136/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "yyz.voidly.ai",
-     "port": 443,
-     "public_key": "Sp8b667raMkPlEyjwh4b+fAp6GcLD6I6wW4u9CeIZ1s=",
-     "preshared_key": "kcENBPBuSpfzQxSyFtWoqQes68U2iGbpGiDHxBQWP2o=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇲🇽 Mexico City - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 16",
-   "mtu": 1280,
-   "address": "10.66.69.179/32",
-   "private_key": "18HmAKPB1R0EWBCMUIXX1tbwxmH1plaoouM3nbynf7Q=",
-   "peers": [
-    {
-     "address": "mex.voidly.ai",
-     "port": 443,
-     "public_key": "f6AkZLq2txNNbval/6ujVCnLFvLeeFiB51ZEQBh55E8=",
-     "pre_shared_key": "iwqVwd1vQdkgz4HpuXCUWm1tO6VHUz080R4gARQaiBA=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇲🇽 Mexico City - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 17",
-   "useIntegratedTun": false,
-   "private_key": "18HmAKPB1R0EWBCMUIXX1tbwxmH1plaoouM3nbynf7Q=",
-   "address": "10.66.69.179/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "mex.voidly.ai",
-     "port": 443,
-     "public_key": "f6AkZLq2txNNbval/6ujVCnLFvLeeFiB51ZEQBh55E8=",
-     "preshared_key": "iwqVwd1vQdkgz4HpuXCUWm1tO6VHUz080R4gARQaiBA=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇦🇺 Sydney - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 18",
-   "mtu": 1280,
-   "address": "10.66.75.114/32",
-   "private_key": "rxrfNQ5dThCz+8un1quA74hYfQx+kWD1hvpzgqt857I=",
-   "peers": [
-    {
-     "address": "syd.voidly.ai",
-     "port": 443,
-     "public_key": "j0NOuqaX+/WUDWpj/8Oj4cxwmTyj63Bbw/xwTdZluxM=",
-     "pre_shared_key": "zOg3rZ5O0URh+djkTKQ9SROUGcsfzHDheYojsTuyBUQ=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇦🇺 Sydney - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 19",
-   "useIntegratedTun": false,
-   "private_key": "rxrfNQ5dThCz+8un1quA74hYfQx+kWD1hvpzgqt857I=",
-   "address": "10.66.75.114/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "syd.voidly.ai",
-     "port": 443,
-     "public_key": "j0NOuqaX+/WUDWpj/8Oj4cxwmTyj63Bbw/xwTdZluxM=",
-     "preshared_key": "zOg3rZ5O0URh+djkTKQ9SROUGcsfzHDheYojsTuyBUQ=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇳🇱 Amsterdam - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 20",
-   "mtu": 1280,
-   "address": "10.66.79.78/32",
-   "private_key": "T/jBY3e0mIW7XXNEhGsKQMn21aBk/hhExfz5YxJOx4U=",
-   "peers": [
-    {
-     "address": "ams.voidly.ai",
-     "port": 443,
-     "public_key": "WGC72r+sJrRcQeVXcJ6rNrhAg1XGRbNw58Esv+2wVQM=",
-     "pre_shared_key": "/ZhQRQaT3ejfwdJ4D9ufeBAeZ4NNsjrc/sXP8IHpd1w=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇳🇱 Amsterdam - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 21",
-   "useIntegratedTun": false,
-   "private_key": "T/jBY3e0mIW7XXNEhGsKQMn21aBk/hhExfz5YxJOx4U=",
-   "address": "10.66.79.78/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "ams.voidly.ai",
-     "port": 443,
-     "public_key": "WGC72r+sJrRcQeVXcJ6rNrhAg1XGRbNw58Esv+2wVQM=",
-     "preshared_key": "/ZhQRQaT3ejfwdJ4D9ufeBAeZ4NNsjrc/sXP8IHpd1w=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇧🇷 São Paulo - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 22",
-   "mtu": 1280,
-   "address": "10.66.68.22/32",
-   "private_key": "bwNmEiEOuyUaBddKYgv5XbR75+wPUFCisiPjwvcj65k=",
-   "peers": [
-    {
-     "address": "gru.voidly.ai",
-     "port": 443,
-     "public_key": "Y1YBxbdI9QgadSepYQPXZ4YYIfFdiP4fQBOMhprlM1I=",
-     "pre_shared_key": "CY7vz2YMZ9hIzFeZ10uvlLtkbBGBqUb3BIHQ08ow5yA=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇧🇷 São Paulo - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 23",
-   "useIntegratedTun": false,
-   "private_key": "bwNmEiEOuyUaBddKYgv5XbR75+wPUFCisiPjwvcj65k=",
-   "address": "10.66.68.22/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "gru.voidly.ai",
-     "port": 443,
-     "public_key": "Y1YBxbdI9QgadSepYQPXZ4YYIfFdiP4fQBOMhprlM1I=",
-     "preshared_key": "CY7vz2YMZ9hIzFeZ10uvlLtkbBGBqUb3BIHQ08ow5yA=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇪🇸 Madrid - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 24",
-   "mtu": 1280,
-   "address": "10.66.197.142/32",
-   "private_key": "h0j6XflxZf7LgEJEv7pWvAtMR70FoUzsqAGv4OJUTKs=",
-   "peers": [
-    {
-     "address": "mad.voidly.ai",
-     "port": 443,
-     "public_key": "ddbKxbgfBRei6DH70zrgk+k+cCVQiopx5+LUVdJaVSw=",
-     "pre_shared_key": "2ADQz3ZhvXwvlbPPih1TLl/G108V6ZibMr2h8sAOeSI=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇪🇸 Madrid - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 25",
-   "useIntegratedTun": false,
-   "private_key": "h0j6XflxZf7LgEJEv7pWvAtMR70FoUzsqAGv4OJUTKs=",
-   "address": "10.66.197.142/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "mad.voidly.ai",
-     "port": 443,
-     "public_key": "ddbKxbgfBRei6DH70zrgk+k+cCVQiopx5+LUVdJaVSw=",
-     "preshared_key": "2ADQz3ZhvXwvlbPPih1TLl/G108V6ZibMr2h8sAOeSI=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇰🇷 Seoul - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 26",
-   "mtu": 1280,
-   "address": "10.66.190.107/32",
-   "private_key": "Z7JCGSqdgIrnrvBn9tAGTrJz5nE6v0Inv4Yz/2ceqKc=",
-   "peers": [
-    {
-     "address": "sel.voidly.ai",
-     "port": 443,
-     "public_key": "H9dVGyHf7T7ed8bhhQiGeGaABE1Q/mXQl4PoWjkbkQ4=",
-     "pre_shared_key": "eNRzEL9jb4CObAe+XSNPO3kYizf5BtktlL8PO4ZKERY=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇰🇷 Seoul - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 27",
-   "useIntegratedTun": false,
-   "private_key": "Z7JCGSqdgIrnrvBn9tAGTrJz5nE6v0Inv4Yz/2ceqKc=",
-   "address": "10.66.190.107/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "sel.voidly.ai",
-     "port": 443,
-     "public_key": "H9dVGyHf7T7ed8bhhQiGeGaABE1Q/mXQl4PoWjkbkQ4=",
-     "preshared_key": "eNRzEL9jb4CObAe+XSNPO3kYizf5BtktlL8PO4ZKERY=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  },
-  {
-   "type": "wireguard",
-   "tag": "🇿🇦 Johannesburg - Expires 23 Dec 2026 2.42 AM GMT+3.30 § 28",
-   "mtu": 1280,
-   "address": "10.66.194.95/32",
-   "private_key": "zz+kqgXBJ33G4hGBCmLGwu9N/clnjq6FZ/RltGKoYJE=",
-   "peers": [
-    {
-     "address": "jnb.voidly.ai",
-     "port": 443,
-     "public_key": "olws0hBSmFK27NrlTOHIN1ima1HFbppM8Em4roXThWA=",
-     "pre_shared_key": "BvQx3KMXzdBtLx6eAmZPlXmqI5JbRFCoO3vNEboTeSE=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ],
-   "noise": {
-    "fake_packet": {
-     "enabled": true,
-     "count": "2-10",
-     "size": "30-50",
-     "delay": "30-50"
-    }
-   }
-  },
-  {
-   "type": "awg",
-   "tag": "🇿🇦 Johannesburg - Expires 23 Dec 2026 2.42 AM GMT+3.30 - AWG § 29",
-   "useIntegratedTun": false,
-   "private_key": "zz+kqgXBJ33G4hGBCmLGwu9N/clnjq6FZ/RltGKoYJE=",
-   "address": "10.66.194.95/32",
-   "mtu": 1280,
-   "awg": {
-    "jc": 30,
-    "jmin": 10,
-    "jmax": 30,
-    "h1": "1",
-    "h2": "2",
-    "h3": "3",
-    "h4": "4"
-   },
-   "peers": [
-    {
-     "address": "jnb.voidly.ai",
-     "port": 443,
-     "public_key": "olws0hBSmFK27NrlTOHIN1ima1HFbppM8Em4roXThWA=",
-     "preshared_key": "BvQx3KMXzdBtLx6eAmZPlXmqI5JbRFCoO3vNEboTeSE=",
-     "allowed_ips": [
-      "0.0.0.0/0",
-      "::/0"
-     ],
-     "persistent_keepalive_interval": 25
-    }
-   ]
-  }
- ]
-}
+#profile-title: Aether 2.5.0 - All Modes
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4#Aether-MASQUE-H3-V4
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v6#Aether-MASQUE-H3-V6
+aether://?protocol=masque&transport=h3&scan=balanced&ip=both#Aether-MASQUE-H3-BOTH
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4#Aether-MASQUE-H2-V4
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v6#Aether-MASQUE-H2-V6
+aether://?protocol=masque&transport=h2&scan=balanced&ip=both#Aether-MASQUE-H2-BOTH
+aether://?protocol=wg&scan=balanced&ip=v4&noize=balanced#Aether-WG-V4
+aether://?protocol=wg&scan=balanced&ip=v6&noize=balanced#Aether-WG-V6
+aether://?protocol=wg&scan=balanced&ip=both&noize=balanced#Aether-WG-BOTH
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4#Aether-GOOL-H3-V4
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v6#Aether-GOOL-H3-V6
+aether://?protocol=gool&transport=h3&scan=balanced&ip=both#Aether-GOOL-H3-BOTH
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4#Aether-GOOL-H2-V4
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v6#Aether-GOOL-H2-V6
+aether://?protocol=gool&transport=h2&scan=balanced&ip=both#Aether-GOOL-H2-BOTH
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4#Aether-MIM-H3-V4
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v6#Aether-MIM-H3-V6
+aether://?protocol=mim&transport=h3&scan=balanced&ip=both#Aether-MIM-H3-BOTH
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4#Aether-MIM-H2-V4
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v6#Aether-MIM-H2-V6
+aether://?protocol=mim&transport=h2&scan=balanced&ip=both#Aether-MIM-H2-BOTH
+aether://?protocol=gool-classic&scan=balanced&ip=v4&noize=balanced#Aether-EXP-GOOL-Classic-V4
+aether://?protocol=gool-classic&scan=balanced&ip=v6&noize=balanced#Aether-EXP-GOOL-Classic-V6
+aether://?protocol=gool-classic&scan=balanced&ip=both&noize=balanced#Aether-EXP-GOOL-Classic-BOTH
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=NL#Aether-GOOL-H3-NAT64-NL
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=GB#Aether-GOOL-H3-NAT64-GB
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=FI#Aether-GOOL-H3-NAT64-FI
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=US#Aether-GOOL-H3-NAT64-US
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=auto#Aether-GOOL-H3-NAT64-AUTO
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&nat64=off#Aether-GOOL-H3-NAT64-OFF
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=NL#Aether-GOOL-H2-NAT64-NL
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=GB#Aether-GOOL-H2-NAT64-GB
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=FI#Aether-GOOL-H2-NAT64-FI
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=US#Aether-GOOL-H2-NAT64-US
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=auto#Aether-GOOL-H2-NAT64-AUTO
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&nat64=off#Aether-GOOL-H2-NAT64-OFF
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=NL#Aether-MIM-H3-NAT64-NL
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=GB#Aether-MIM-H3-NAT64-GB
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=FI#Aether-MIM-H3-NAT64-FI
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=US#Aether-MIM-H3-NAT64-US
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=auto#Aether-MIM-H3-NAT64-AUTO
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&nat64=off#Aether-MIM-H3-NAT64-OFF
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=NL#Aether-MIM-H2-NAT64-NL
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=GB#Aether-MIM-H2-NAT64-GB
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=FI#Aether-MIM-H2-NAT64-FI
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=US#Aether-MIM-H2-NAT64-US
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=auto#Aether-MIM-H2-NAT64-AUTO
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&nat64=off#Aether-MIM-H2-NAT64-OFF
+aether://?protocol=masque&transport=h3&scan=turbo&ip=v4#Aether-MASQUE-H3-SCAN-TURBO
+aether://?protocol=masque&transport=h3&scan=thorough&ip=v4#Aether-MASQUE-H3-SCAN-THOROUGH
+aether://?protocol=masque&transport=h3&scan=stealth&ip=v4#Aether-MASQUE-H3-SCAN-STEALTH
+aether://?protocol=masque&transport=h2&scan=turbo&ip=v4#Aether-MASQUE-H2-SCAN-TURBO
+aether://?protocol=masque&transport=h2&scan=thorough&ip=v4#Aether-MASQUE-H2-SCAN-THOROUGH
+aether://?protocol=masque&transport=h2&scan=stealth&ip=v4#Aether-MASQUE-H2-SCAN-STEALTH
+aether://?protocol=wg&scan=turbo&ip=v4&noize=balanced#Aether-WG-SCAN-TURBO
+aether://?protocol=wg&scan=thorough&ip=v4&noize=balanced#Aether-WG-SCAN-THOROUGH
+aether://?protocol=wg&scan=stealth&ip=v4&noize=balanced#Aether-WG-SCAN-STEALTH
+aether://?protocol=gool&transport=h3&scan=turbo&ip=v4#Aether-GOOL-H3-SCAN-TURBO
+aether://?protocol=gool&transport=h3&scan=thorough&ip=v4#Aether-GOOL-H3-SCAN-THOROUGH
+aether://?protocol=gool&transport=h3&scan=stealth&ip=v4#Aether-GOOL-H3-SCAN-STEALTH
+aether://?protocol=gool&transport=h2&scan=turbo&ip=v4#Aether-GOOL-H2-SCAN-TURBO
+aether://?protocol=gool&transport=h2&scan=thorough&ip=v4#Aether-GOOL-H2-SCAN-THOROUGH
+aether://?protocol=gool&transport=h2&scan=stealth&ip=v4#Aether-GOOL-H2-SCAN-STEALTH
+aether://?protocol=mim&transport=h3&scan=turbo&ip=v4#Aether-MIM-H3-SCAN-TURBO
+aether://?protocol=mim&transport=h3&scan=thorough&ip=v4#Aether-MIM-H3-SCAN-THOROUGH
+aether://?protocol=mim&transport=h3&scan=stealth&ip=v4#Aether-MIM-H3-SCAN-STEALTH
+aether://?protocol=mim&transport=h2&scan=turbo&ip=v4#Aether-MIM-H2-SCAN-TURBO
+aether://?protocol=mim&transport=h2&scan=thorough&ip=v4#Aether-MIM-H2-SCAN-THOROUGH
+aether://?protocol=mim&transport=h2&scan=stealth&ip=v4#Aether-MIM-H2-SCAN-STEALTH
+aether://?protocol=gool-classic&scan=turbo&ip=v4&noize=balanced#Aether-EXP-GOOL-Classic-SCAN-TURBO
+aether://?protocol=gool-classic&scan=thorough&ip=v4&noize=balanced#Aether-EXP-GOOL-Classic-SCAN-THOROUGH
+aether://?protocol=gool-classic&scan=stealth&ip=v4&noize=balanced#Aether-EXP-GOOL-Classic-SCAN-STEALTH
+aether://?protocol=wg&scan=balanced&ip=v4&noize=off#Aether-WG-NOIZE-OFF
+aether://?protocol=wg&scan=balanced&ip=v4&noize=light#Aether-WG-NOIZE-LIGHT
+aether://?protocol=wg&scan=balanced&ip=v4&noize=aggressive#Aether-WG-NOIZE-AGGRESSIVE
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&noize=off#Aether-GOOL-H3-NOIZE-OFF
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&noize=light#Aether-GOOL-H3-NOIZE-LIGHT
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&noize=aggressive#Aether-GOOL-H3-NOIZE-AGGRESSIVE
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&noize=off#Aether-GOOL-H2-NOIZE-OFF
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&noize=light#Aether-GOOL-H2-NOIZE-LIGHT
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&noize=aggressive#Aether-GOOL-H2-NOIZE-AGGRESSIVE
+aether://?protocol=gool-classic&scan=balanced&ip=v4&noize=off#Aether-EXP-GOOL-Classic-NOIZE-OFF
+aether://?protocol=gool-classic&scan=balanced&ip=v4&noize=light#Aether-EXP-GOOL-Classic-NOIZE-LIGHT
+aether://?protocol=gool-classic&scan=balanced&ip=v4&noize=aggressive#Aether-EXP-GOOL-Classic-NOIZE-AGGRESSIVE
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&opener=auto#Aether-MASQUE-H3-OPENER-AUTO
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&opener=stun#Aether-MASQUE-H3-OPENER-STUN
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&opener=quic-v2#Aether-MASQUE-H3-OPENER-QUIC-V2
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&opener=off#Aether-MASQUE-H3-OPENER-OFF
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&opener=auto#Aether-GOOL-H3-OPENER-AUTO
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&opener=stun#Aether-GOOL-H3-OPENER-STUN
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&opener=quic-v2#Aether-GOOL-H3-OPENER-QUIC-V2
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&opener=off#Aether-GOOL-H3-OPENER-OFF
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&opener=auto#Aether-MIM-H3-OPENER-AUTO
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&opener=stun#Aether-MIM-H3-OPENER-STUN
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&opener=quic-v2#Aether-MIM-H3-OPENER-QUIC-V2
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&opener=off#Aether-MIM-H3-OPENER-OFF
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&sni=auto#Aether-MASQUE-H3-SNI-AUTO
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&sni=none#Aether-MASQUE-H3-SNI-NONE
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-MASQUE-H3-SNI-DEFAULT
+aether://?protocol=masque&transport=h3&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-MASQUE-H3-SNI-CF
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4&sni=auto#Aether-MASQUE-H2-SNI-AUTO
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4&sni=none#Aether-MASQUE-H2-SNI-NONE
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-MASQUE-H2-SNI-DEFAULT
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-MASQUE-H2-SNI-CF
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&sni=auto#Aether-GOOL-H3-SNI-AUTO
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&sni=none#Aether-GOOL-H3-SNI-NONE
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-GOOL-H3-SNI-DEFAULT
+aether://?protocol=gool&transport=h3&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-GOOL-H3-SNI-CF
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&sni=auto#Aether-GOOL-H2-SNI-AUTO
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&sni=none#Aether-GOOL-H2-SNI-NONE
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-GOOL-H2-SNI-DEFAULT
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-GOOL-H2-SNI-CF
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&sni=auto#Aether-MIM-H3-SNI-AUTO
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&sni=none#Aether-MIM-H3-SNI-NONE
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-MIM-H3-SNI-DEFAULT
+aether://?protocol=mim&transport=h3&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-MIM-H3-SNI-CF
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&sni=auto#Aether-MIM-H2-SNI-AUTO
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&sni=none#Aether-MIM-H2-SNI-NONE
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&sni=consumer-masque.cloudflareclient.com#Aether-MIM-H2-SNI-DEFAULT
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&sni=www.cloudflare.com#Aether-MIM-H2-SNI-CF
+aether://?protocol=masque&transport=h3&scan=ironclad&ip=v4#Aether-EXP-MASQUE-H3-SCAN-IRONCLAD
+aether://?protocol=wg&scan=ironclad&ip=v4&noize=balanced#Aether-EXP-WG-SCAN-IRONCLAD
+aether://?protocol=masque&transport=h2&scan=balanced&ip=v4&fragment=10-100%2C10-30%2Ctlshello#Aether-EXP-MASQUE-H2-FRAGMENT
+aether://?protocol=gool&transport=h2&scan=balanced&ip=v4&fragment=10-100%2C10-30%2Ctlshello#Aether-EXP-GOOL-H2-FRAGMENT
+aether://?protocol=mim&transport=h2&scan=balanced&ip=v4&fragment=10-100%2C10-30%2Ctlshello#Aether-EXP-MIM-H2-FRAGMENT
